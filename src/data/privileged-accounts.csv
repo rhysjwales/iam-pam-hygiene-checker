@@ -1,0 +1,46 @@
+﻿AccountName,AccountType,Enabled,Owner,IsShared,AssignmentType,LastLogon,BreakGlass,MfaRegistered,InVault
+adm.rhys.price,Domain Admin,True,TVP01,No,Standing,2026-12-15,No,Yes,Yes
+adm.carys.morgan,Domain Admin,True,TVP02,No,Standing,2026-12-01,No,Yes,Yes
+adm.owain.davies,Domain Admin,True,TVP03,No,Standing,2026-11-28,No,Yes,Yes
+adm.ffion.rees,Enterprise Admin,True,TVP01,No,Permanent,2026-12-05,No,Yes,Yes
+svc.shared.backup,Service Account,True,,Yes,Eligible,2026-12-12,No,Yes,Yes
+adm.shared.helpdesk,Server Admin,True,,Yes,Eligible,2026-12-09,No,Yes,Yes
+svc.shared.batch,Service Account,True,,Yes,Eligible,2026-12-14,No,Yes,Yes
+adm.seren.lewis,Server Admin,True,TVP07,No,Eligible,2026-12-02,No,Yes,Yes
+svc.payroll.extract,Service Account,True,TVP07,No,Eligible,2026-12-03,No,Yes,Yes
+breakglass01,Break Glass,True,TVP01,No,Standing,2026-03-01,Yes,No,Yes
+adm.huw.griffiths,Server Admin,True,TVP04,No,Eligible,2026-06-14,No,Yes,Yes
+svc.legacy.report,Service Account,True,TVP05,No,Eligible,2026-05-02,No,Yes,Yes
+adm.lowri.edwards,Database Admin,True,TVP06,No,Eligible,2026-12-08,No,Yes,No
+svc.sql.agent,Service Account,True,TVP02,No,Eligible,2026-12-11,No,Yes,No
+adm.gareth.james,Server Admin,True,TVP01,No,Checked out,2026-12-01,No,Yes,Yes
+adm.angharad.powell,Database Admin,True,TVP02,No,Eligible,2026-12-02,No,Yes,Yes
+adm.rhian.lloyd,Network Admin,True,TVP03,No,Eligible,2026-12-03,No,Yes,Yes
+svc.steffan.owen,Service Account,True,TVP04,No,Eligible,2026-12-04,No,Yes,Yes
+adm.eleri.jenkins,Application Admin,False,TVP05,No,Eligible,2025-11-20,No,Yes,Yes
+adm.aled.phillips,Server Admin,True,TVP06,No,Eligible,2026-12-06,No,Yes,Yes
+adm.cerys.hopkins,Database Admin,True,TVP01,No,Eligible,2026-12-07,No,Yes,Yes
+adm.sioned.havard,Network Admin,True,TVP02,No,Checked out,2026-12-08,No,Yes,Yes
+svc.ieuan.pritchard,Service Account,True,TVP03,No,Eligible,2026-12-09,No,Yes,Yes
+adm.catrin.roberts,Application Admin,True,TVP04,No,Eligible,2026-12-10,No,Yes,Yes
+adm.geraint.samuel,Server Admin,True,TVP05,No,Eligible,2026-12-11,No,Yes,Yes
+adm.mared.beynon,Database Admin,True,TVP06,No,Eligible,2026-12-12,No,Yes,Yes
+adm.emrys.mathias,Network Admin,True,TVP01,No,Eligible,2026-12-13,No,Yes,Yes
+svc.heledd.walters,Service Account,True,TVP02,No,Eligible,2026-12-14,No,Yes,Yes
+adm.llinos.francis,Application Admin,True,TVP03,No,Checked out,2026-12-15,No,Yes,Yes
+adm.dewi.pugh,Server Admin,True,TVP04,No,Eligible,2026-12-16,No,Yes,Yes
+adm.anwen.harries,Database Admin,True,TVP05,No,Eligible,2026-12-17,No,Yes,Yes
+adm.macsen.richards,Network Admin,False,TVP06,No,Eligible,2026-12-18,No,Yes,Yes
+svc.tegwen.david,Service Account,True,TVP01,No,Eligible,2026-12-01,No,Yes,Yes
+adm.bryn.hughes,Application Admin,True,TVP02,No,Eligible,2026-12-02,No,Yes,Yes
+adm.efa.thomas,Server Admin,True,TVP03,No,Eligible,2026-12-03,No,Yes,Yes
+adm.cai.williams,Database Admin,True,TVP04,No,Checked out,2026-12-04,No,Yes,Yes
+adm.nerys.jones,Network Admin,True,TVP05,No,Eligible,2026-12-05,No,Yes,Yes
+svc.osian.evans,Service Account,True,TVP06,No,Eligible,2026-12-06,No,Yes,Yes
+adm.bethan.prosser,Application Admin,True,TVP01,No,Eligible,2026-12-07,No,Yes,Yes
+adm.gwyn.bevan,Server Admin,True,TVP02,No,Eligible,2026-12-08,No,Yes,Yes
+adm.mari.howells,Database Admin,True,TVP03,No,Eligible,2026-12-09,No,Yes,Yes
+adm.ifan.vaughan,Network Admin,True,TVP04,No,Eligible,2026-12-10,No,Yes,Yes
+svc.alun.meredith,Service Account,True,TVP05,No,Checked out,2026-12-11,No,Yes,Yes
+adm.eiry.bowen,Application Admin,True,TVP06,No,Eligible,2026-12-12,No,Yes,Yes
+adm.hywel.parry,Server Admin,True,TVP01,No,Eligible,2026-12-13,No,Yes,Yes

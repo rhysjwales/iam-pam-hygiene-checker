@@ -4,7 +4,7 @@ A 100% client-side, zero-upload browser demo that checks privileged-account, vau
 
 This is a practical demo of identity and access management practice, using fictional privileged access data for **Taff Valley Services**. All sample data is synthetic.
 
-Planned live demo: `rhysj.wales/tools/pam-hygiene-checker/`
+Live demo: [https://rhysj.wales/tools/pam-hygiene-checker/](https://rhysj.wales/tools/pam-hygiene-checker/)
 
 ## Privacy & Security Guarantees
 
